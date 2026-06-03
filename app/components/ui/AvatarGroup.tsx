@@ -1,4 +1,4 @@
-import { avatars } from "@/app/constants/servces";
+import { avatars } from "@/app/constants/avatars";
 import Avatar from "./Avatar";
 
 const AvatarGroup = () => {
