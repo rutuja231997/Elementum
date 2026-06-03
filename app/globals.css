@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-foreground: #000000;
+  --color-highlight-primary: #d7eedd;
+  --color-highlight-secondary: #ffc2ea;
+
+  --color-geo-primary: #ff7171;
+  --color-geo-secondary: #934cec;
+
+  --font-gerbil: var(--font-gerbil);
+  --font-satoshi: var(--font-satoshi);
+}
